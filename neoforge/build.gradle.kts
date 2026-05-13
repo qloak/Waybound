@@ -3,6 +3,7 @@ plugins {
     id("dev.architectury.loom")
     id("architectury-plugin")
     id("maven-publish")
+    id("com.github.johnrengelman.shadow") version "8.1.1"
 }
 
 architectury {
