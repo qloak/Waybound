@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "waybound",
+  "version": "${version}",
+  "name": "Waybound",
+  "description": "A waypoint teleportation compass mod.",
+  "authors": ["qloak"],
+  "license": "MIT",
+  "icon": "assets/waybound/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.qloak.waybound.fabric.WayboundFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*",
+    "architectury": ">=13.0.0",
+    "qlibs": ">=1.0.0"
+  }
+}

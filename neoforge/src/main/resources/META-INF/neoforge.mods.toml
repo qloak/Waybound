@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "waybound"
+version = "${version}"
+displayName = "Waybound"
+description = "A waypoint teleportation compass mod."
+authors = "qloak"
+
+[[dependencies.waybound]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.waybound]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.waybound]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.waybound]]
+modId = "qlibs"
+type = "required"
+versionRange = "[1.0.0,)"
+ordering = "NONE"
+side = "BOTH"
